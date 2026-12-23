@@ -1,0 +1,33 @@
+# Keil local output and per-user state
+/Objects/
+/Listings/
+/Listing/
+/Output/
+*.uvgui.*
+*.uvguix.*
+*.uvopt
+*.uvoptx
+*.uvprojx.saved_uv4
+*.saved_uv4
+*.build_log.htm
+*.bak
+*.dep
+*.crf
+*.lnp
+*.axf
+*.obj
+*.o
+*.lst
+*.map
+JLinkLog.txt
+JLinkSettings.ini
+*.scvd
+*.sisc
+# Local workstation and archives
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+*.zip
+*.rar
+*.7z
